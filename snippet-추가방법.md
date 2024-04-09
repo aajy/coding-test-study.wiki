@@ -16,4 +16,4 @@
 ```
 
 1. my 를 입력하고 codingtest 가 나오면 enter 를 눌러주세요.
-2. file 부분에서 -wh 을 -jy 으로 바꾸시면 됩니다.
+2. 7 번째 line 에서 file 부분에서 -wh 을 -jy 으로 바꾸시면 됩니다.
